@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there 👋 I'm John Rey De Guzman  
 
-<!--
-**jrdeguzman-04/jrdeguzman-04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- I’m a Computer Engineering student at the University of Eastern Philippines.  
+- I’m interested in **Data Analysis** using **Excel** and **SQL**.  
+- My goal is to improve my skills in analyzing data and making useful insights.  
 
-Here are some ideas to get you started:
+##  What I’m learning
+- Data cleaning and organizing in **Excel**  
+- Using formulas and pivot tables for analysis  
+- Writing **SQL queries** to manage and analyze data  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- GitHub: [jrdeguzman-04](https://github.com/jrdeguzman-04)  
+- Facebook: [https://facebook.com/yourprofile](https://facebook.com/yourprofile)  
