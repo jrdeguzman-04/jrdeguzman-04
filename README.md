@@ -11,4 +11,4 @@
 
 ## 📫 Connect with me
 - GitHub: [jrdeguzman-04](https://github.com/jrdeguzman-04)  
-- Facebook: [https://facebook.com/yourprofile](https://www.facebook.com/jr.caspe.752/)  
+- Facebook: [https://facebook.com/JohnReyDeGuzman](https://www.facebook.com/jr.caspe.752/)  
