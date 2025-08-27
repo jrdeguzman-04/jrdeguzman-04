@@ -1,6 +1,6 @@
 # Hi there 👋 I'm John Rey De Guzman  
 
-- I’m a Computer Engineering student at the University of Eastern Philippines.  
+- I’m a Computer Engineering student.  
 - I’m interested in **Data Analysis** using **Excel** and **SQL**.  
 - My goal is to improve my skills in analyzing data and making useful insights.  
 
